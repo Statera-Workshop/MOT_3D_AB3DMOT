@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-mot_3d_ab3dmot)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # MOT_3D_AB3DMOT
 
 **AB3DMOT** - 3D multi-object tracking on LiDAR detections (Complex-YOLO and YOLO3D, 12 detector heads
